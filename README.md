@@ -97,10 +97,14 @@ Technologies:
 
 ## 📊 GitHub Stats
 
-![Chamika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chamika-kasthuri09&show_icons=true)
+![Chamika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chamika-kasthuri09&show_icons=true&theme=transparent)
 
 ---
 
 ## 🤝 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/chamika-kasthuriarachchi-1b2a863a3
+<p align="left">
+<a href="https://www.linkedin.com/in/chamika-kasthuriarachchi-1b2a863a3" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+</p>
