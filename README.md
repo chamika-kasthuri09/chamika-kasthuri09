@@ -101,6 +101,11 @@ Technologies:
 
 ---
 
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chamika-kasthuri09&layout=compact)
+
+
 ## 🤝 Connect With Me
 
 <p align="left">
