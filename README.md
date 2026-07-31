@@ -5,8 +5,8 @@
 </div>
 
 🎓 BSc (Hons) Computer Science Undergraduate at SLIIT
-🚀 Aspiring QA Automation Engineer
-💻 Passionate about Software Testing, Backend Development, and Cloud Technologies
+| Aspiring QA Automation Engineer
+| Passionate about Software Testing, Backend Development, and Cloud Technologies
 
 ---
 
