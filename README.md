@@ -103,4 +103,4 @@ Technologies:
 
 ## 🤝 Connect With Me
 
-LinkedIn: Add your LinkedIn URL here
+LinkedIn: https://www.linkedin.com/in/chamika-kasthuriarachchi-1b2a863a3
