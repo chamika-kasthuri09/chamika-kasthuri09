@@ -4,7 +4,7 @@
 
 </div>
 
-🎓 Computer Science Undergrad @ SLIIT · 🧪 QA Automation Engineer · ☕ Java & Selenium · ☁️ Backend & Cloud
+🎓 Computer Science Undergrad at SLIIT · 🧪 QA Automation Engineer · ☕ Java & Selenium · ☁️ Backend & Cloud
 
 ---
 
