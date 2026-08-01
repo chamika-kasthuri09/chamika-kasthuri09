@@ -1,7 +1,7 @@
 <div align="center">
 
-  # 🎓 Chamika Kasthuriarachchi
-  **Computer Science Undergraduate at SLIIT · QA Automation Engineer · Java & Selenium Specialist**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Chamika+Viduranga+%F0%9F%91%8B;QA+Automation+Engineer;Java+%7C+Selenium+%7C+Spring+Boot;Building+Reliable+Software+Systems" alt="Typing SVG" />
+
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com)
   [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail)](mailto:your-email@example.com)
@@ -55,18 +55,6 @@
 - 🐳 **Containerization:** Dockerizing test environments
 - ☁️ **Cloud Services:** AWS Core Services (EC2, S3, Lambda)
 - 🤖 **AI in Testing:** AI-assisted test generation and self-healing automation scripts
-
----
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chamika-kasthuri09&show_icons=true&theme=tokyonight" alt="Chamika's GitHub Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chamika-kasthuri09&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
 
 ---
 
