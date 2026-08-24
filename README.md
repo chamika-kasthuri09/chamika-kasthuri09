@@ -8,6 +8,8 @@
 
 </div>
 
+🌐 **Live Portfolio:** [View Website](https://chamika-kasthuri09.github.io/chamika-portfolio/)
+
 ---
 
 ### 👨‍💻 About Me
