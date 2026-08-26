@@ -25,9 +25,9 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | `Java` `Python` `JavaScript` |
+| **Languages** | `Java` `Python` `JavaScript` `C` |
 | **QA Automation** | `Selenium WebDriver` `TestNG` `Maven` `Page Object Model (POM)` |
-| **Backend & Database** | `Spring Boot` `REST API` `MySQL` |
+| **Backend & Database** | `Spring Boot` `REST API` `MySQL` `PostgreSQL` |
 | **DevOps & Cloud**| `AWS` `Docker` `Git` `GitHub Actions` |
 
 ---
